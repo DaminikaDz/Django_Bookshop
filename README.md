@@ -1,5 +1,24 @@
 # Book Shop
 
+This project is a full-stack web application of an online bookshop developed with Django and Django REST Framework.
+
+The application allows users to browse books, create accounts, manage book data, and interact with the system through both web interface and REST API.
+
+## Features
+
+- User registration, login, and password reset (Django authentication)
+- Book management (create, edit, view, list)
+- Server-side and client-side form validation
+- Responsive UI with custom CSS
+- REST API endpoints returning JSON
+- Admin panel for managing data
+
+## Tech Stack
+
+- Django
+- Django REST Framework
+- HTML, CSS, JavaScript
+
 ## Jak uruchomić
 
 1. Stwórz i aktywuj wirtualne środowisko:
