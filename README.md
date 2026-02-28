@@ -19,45 +19,45 @@ The application allows users to browse books, create accounts, manage book data,
 - Django REST Framework
 - HTML, CSS, JavaScript
 
-## Jak uruchomić
+## How to run
 
-1. Stwórz i aktywuj wirtualne środowisko:
+1. Create and activate a virtual environment:
 
    ```bash
    python -m venv venv
    source venv/bin/activate  # Windows: venv\Scripts\activate
    ```
 
-2. Zainstaluj zależności:
+2. Install dependencies:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Wykonaj migracje bazy danych:
+3. Apply database migrations:
 
    ```bash
    python manage.py migrate
    ```
 
-4. Utwórz superusera (do panelu admina):
+4. Create a superuser (for the admin panel):
 
    ```bash
    python manage.py createsuperuser
    ```
 
-5. Uruchom serwer deweloperski:
+5. Run the development server:
 
    ```bash
    python manage.py runserver
    ```
 
-6. Wejdź na:
-   - `http://127.0.0.1:8000/` – strona główna
-   - `http://127.0.0.1:8000/admin/` – panel administracyjny
-   - `http://127.0.0.1:8000/api/books/` – REST API listy książek
+6. Open in your browser:
+   - `http://127.0.0.1:8000/` – homepage  
+   - `http://127.0.0.1:8000/admin/` – admin panel 
+   - `http://127.0.0.1:8000/api/books/` – books list REST API 
 
-## Uwaga
+## Note
 
-- W projekcie użyto `EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"`,
-  więc link do resetu hasła pojawia się w konsoli (terminalu), a nie jest faktycznie wysyłany e‑mailem.
+- The project uses `EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"`,
+so the password reset link appears in the console (terminal) instead of being actually sent by email.
