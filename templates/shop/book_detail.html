@@ -1,0 +1,49 @@
+{% extends 'shop/base.html' %}
+{% block title %}{{ book.title }} – Book Shop{% endblock %}
+{% block content %}
+    <article class="book-detail">
+        <header>
+            <h1>{{ book.title }}</h1>
+            <p class="book-detail__author">{{ book.author }}</p>
+            <p class="book-detail__price">{{ book.price }} zł</p>
+            <p>{{ book.description }}</p>
+            {% if book.stock > 0 %}
+                <button class="btn btn-primary js-add-to-cart"
+                        data-book-id="{{ book.id }}">
+                    Dodaj do koszyka
+                </button>
+            {% else %}
+                <span class="badge badge--secondary">Brak w magazynie</span>
+            {% endif %}
+        </header>
+    </article>
+
+    <section class="reviews">
+        <h2>Recenzje</h2>
+        <ul class="reviews__list">
+            {% for review in reviews %}
+                <li class="reviews__item">
+                    <strong>{{ review.user.username }}</strong>
+                    <span class="reviews__rating">{{ review.rating }}/5</span>
+                    <p>{{ review.comment }}</p>
+                    <small>{{ review.created_at|date:"Y-m-d H:i" }}</small>
+                </li>
+            {% empty %}
+                <li>Brak recenzji dla tej książki.</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Dodaj recenzję</h3>
+        <form method="post" class="form" id="review-form">
+            {% csrf_token %}
+            {{ form.non_field_errors }}
+            <div class="form__row">
+                {{ form.rating.label_tag }} {{ form.rating }}
+            </div>
+            <div class="form__row">
+                {{ form.comment.label_tag }} {{ form.comment }}
+            </div>
+            <button type="submit" class="btn btn-primary">Zapisz recenzję</button>
+        </form>
+    </section>
+{% endblock %}

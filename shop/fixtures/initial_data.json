@@ -1,0 +1,151 @@
+[
+  {
+    "model": "shop.author",
+    "pk": 1,
+    "fields": {
+      "first_name": "Andrzej",
+      "last_name": "Sapkowski",
+      "bio": "Polski pisarz fantasy, autor sagi o Wiedźminie."
+    }
+  },
+  {
+    "model": "shop.author",
+    "pk": 2,
+    "fields": {
+      "first_name": "George",
+      "last_name": "Orwell",
+      "bio": "Brytyjski pisarz, autor powieści dystopijnych."
+    }
+  },
+  {
+    "model": "shop.author",
+    "pk": 3,
+    "fields": {
+      "first_name": "Frank",
+      "last_name": "Herbert",
+      "bio": "Amerykański pisarz science fiction."
+    }
+  },
+  {
+    "model": "shop.author",
+    "pk": 4,
+    "fields": {
+      "first_name": "Yuval Noah",
+      "last_name": "Harari",
+      "bio": "Historyk i autor książek popularnonaukowych."
+    }
+  },
+
+  {
+    "model": "shop.book",
+    "pk": 1,
+    "fields": {
+      "title": "Wiedźmin: Ostatnie życzenie",
+      "author": 1,
+      "description": "Zbiór opowiadań o Geralcie z Rivii.",
+      "price": "39.99",
+      "published_date": "1993-01-01",
+      "stock": 10,
+      "category": "Fantasy",
+      "created_at": "2025-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 2,
+    "fields": {
+      "title": "Wiedźmin: Miecz przeznaczenia",
+      "author": 1,
+      "description": "Drugi tom opowiadań o Wiedźminie.",
+      "price": "42.99",
+      "published_date": "1992-01-01",
+      "stock": 8,
+      "category": "Fantasy",
+      "created_at": "2025-01-01T12:05:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 3,
+    "fields": {
+      "title": "Rok 1984",
+      "author": 2,
+      "description": "Klasyczna powieść dystopijna o totalitaryzmie.",
+      "price": "29.99",
+      "published_date": "1949-01-01",
+      "stock": 5,
+      "category": "Dystopia",
+      "created_at": "2025-01-01T12:10:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 4,
+    "fields": {
+      "title": "Folwark zwierzęcy",
+      "author": 2,
+      "description": "Alegoryczna opowieść o władzy i rewolucji.",
+      "price": "24.99",
+      "published_date": "1945-01-01",
+      "stock": 6,
+      "category": "Dystopia",
+      "created_at": "2025-01-01T12:15:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 5,
+    "fields": {
+      "title": "Diuna",
+      "author": 3,
+      "description": "Epicka saga science fiction o planecie Arrakis.",
+      "price": "44.99",
+      "published_date": "1965-01-01",
+      "stock": 7,
+      "category": "Sci-Fi",
+      "created_at": "2025-01-01T12:20:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 6,
+    "fields": {
+      "title": "Mesjasz Diuny",
+      "author": 3,
+      "description": "Kontynuacja losów Paula Atrydy.",
+      "price": "41.99",
+      "published_date": "1969-01-01",
+      "stock": 6,
+      "category": "Sci-Fi",
+      "created_at": "2025-01-01T12:25:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 7,
+    "fields": {
+      "title": "Sapiens. Od zwierząt do bogów",
+      "author": 4,
+      "description": "Krótka historia ludzkości.",
+      "price": "49.99",
+      "published_date": "2011-01-01",
+      "stock": 9,
+      "category": "Popularnonaukowa",
+      "created_at": "2025-01-01T12:30:00Z"
+    }
+  },
+  {
+    "model": "shop.book",
+    "pk": 8,
+    "fields": {
+      "title": "Homo Deus",
+      "author": 4,
+      "description": "Rozważania o przyszłości ludzkości.",
+      "price": "46.99",
+      "published_date": "2015-01-01",
+      "stock": 4,
+      "category": "Popularnonaukowa",
+      "created_at": "2025-01-01T12:35:00Z"
+    }
+  }
+]

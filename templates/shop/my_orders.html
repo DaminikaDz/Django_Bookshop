@@ -1,0 +1,18 @@
+{% extends 'shop/base.html' %}
+{% block title %}Moje zamówienia – Book Shop{% endblock %}
+{% block content %}
+    <h1>Moje zamówienia</h1>
+    {% if orders %}
+        <ul class="orders-list">
+            {% for order in orders %}
+                <li>
+                    <a href="{% url 'shop:order-summary' pk=order.pk %}">
+                        Zamówienie #{{ order.id }} – {{ order.created_at|date:"Y-m-d H:i" }} – {{ order.total_price }} zł
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Nie masz jeszcze żadnych zamówień.</p>
+    {% endif %}
+{% endblock %}

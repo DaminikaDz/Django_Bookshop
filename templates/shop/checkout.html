@@ -1,0 +1,40 @@
+{% extends 'shop/base.html' %}
+{% block title %}Zamówienie – Book Shop{% endblock %}
+{% block content %}
+    <h1>Dane do zamówienia</h1>
+    <form method="post" class="form js-validate-checkout">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+        <div class="form__row">
+            {{ form.full_name.label_tag }} {{ form.full_name }}
+            {{ form.full_name.errors }}
+        </div>
+        <div class="form__row">
+            {{ form.email.label_tag }} {{ form.email }}
+            {{ form.email.errors }}
+        </div>
+        <div class="form__row">
+            {{ form.address.label_tag }} {{ form.address }}
+            {{ form.address.errors }}
+        </div>
+        <div class="form__row">
+            {{ form.city.label_tag }} {{ form.city }}
+            {{ form.city.errors }}
+        </div>
+        <div class="form__row">
+            {{ form.postal_code.label_tag }} {{ form.postal_code }}
+            {{ form.postal_code.errors }}
+        </div>
+        <div class="form__row">
+            {{ form.delivery_date.label_tag }} {{ form.delivery_date }}
+            {{ form.delivery_date.errors }}
+        </div>
+        <div class="form__row">
+            <label>
+                {{ form.agree_terms }} Akceptuję regulamin
+            </label>
+            {{ form.agree_terms.errors }}
+        </div>
+        <button type="submit" class="btn btn-primary">Złóż zamówienie</button>
+    </form>
+{% endblock %}

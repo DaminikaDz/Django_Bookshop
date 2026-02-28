@@ -1,0 +1,16 @@
+<article class="book-card">
+    <h3 class="book-card__title">
+        <a href="{% url 'shop:book-detail' pk=book.pk %}">{{ book.title }}</a>
+    </h3>
+    <p class="book-card__author">{{ book.author }}</p>
+    <p class="book-card__price">{{ book.price }} zł</p>
+    <p class="book-card__category">{{ book.category }}</p>
+    {% if book.stock > 0 %}
+        <button class="btn btn-primary js-add-to-cart"
+                data-book-id="{{ book.id }}">
+            Dodaj do koszyka
+        </button>
+    {% else %}
+        <span class="badge badge--secondary">Brak w magazynie</span>
+    {% endif %}
+</article>

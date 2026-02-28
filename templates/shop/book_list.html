@@ -1,0 +1,27 @@
+{% extends 'shop/base.html' %}
+{% block title %}Book Shop – Książki{% endblock %}
+{% block content %}
+    <h1>Wszystkie książki</h1>
+    <form method="get" class="form" id="search-form">
+        {{ form.non_field_errors }}
+        <div class="form__row">
+            {{ form.query.label_tag }} {{ form.query }}
+        </div>
+        <div class="form__row">
+            {{ form.min_price.label_tag }} {{ form.min_price }}
+            {{ form.max_price.label_tag }} {{ form.max_price }}
+        </div>
+        <div class="form__row">
+            {{ form.category.label_tag }} {{ form.category }}
+            <label>{{ form.available_only }} {{ form.available_only.label }}</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Filtruj</button>
+    </form>
+    <div class="book-grid" id="book-list">
+        {% for book in books %}
+            {% include 'shop/partials/_book_card.html' with book=book %}
+        {% empty %}
+            <p>Brak książek.</p>
+        {% endfor %}
+    </div>
+{% endblock %}

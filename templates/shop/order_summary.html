@@ -1,0 +1,13 @@
+{% extends 'shop/base.html' %}
+{% block title %}Podsumowanie zamówienia – Book Shop{% endblock %}
+{% block content %}
+    <h1>Podsumowanie zamówienia #{{ order.id }}</h1>
+    <p>Dziękujemy za złożenie zamówienia, {{ order.full_name }}!</p>
+    <p>Łączna kwota: {{ order.total_price }} zł</p>
+    <h2>Pozycje</h2>
+    <ul>
+        {% for item in order.items.all %}
+            <li>{{ item.book.title }} – {{ item.quantity }} szt.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

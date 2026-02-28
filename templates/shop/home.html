@@ -1,0 +1,21 @@
+{% extends 'shop/base.html' %}
+{% block title %}Book Shop – Strona główna{% endblock %}
+{% block content %}
+    <section class="hero">
+        <div>
+            <h1>Witamy w Book Shop</h1>
+            <p>Odkryj najlepsze książki z naszej kolekcji.</p>
+            <a href="{% url 'shop:book-list' %}" class="btn btn-primary">Przeglądaj książki</a>
+        </div>
+    </section>
+    <section>
+        <h2>Polecane książki</h2>
+        <div class="book-grid">
+            {% for book in books %}
+                {% include 'shop/partials/_book_card.html' with book=book %}
+            {% empty %}
+                <p>Brak książek do wyświetlenia.</p>
+            {% endfor %}
+        </div>
+    </section>
+{% endblock %}
